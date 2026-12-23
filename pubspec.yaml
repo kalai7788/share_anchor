@@ -1,0 +1,13 @@
+name: share_anchor
+version: 0.1.0
+description: Anchor an iPad share popover to the visible bounds of a Flutter widget, including transformed buttons.
+repository: https://github.com/kalai7788/share_anchor
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
